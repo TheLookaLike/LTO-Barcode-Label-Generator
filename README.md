@@ -36,6 +36,10 @@ Output executable: `bin\Release\TapeLabelGenerator.exe`
 
 You can also open `TapeLabelGenerator.csproj` in Visual Studio or build with `MSBuild.exe`.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 ## Contact
 
 **Ahmed Samir**  
