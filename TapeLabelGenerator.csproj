@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>TapeLabelGenerator</RootNamespace>
+    <AssemblyName>TapeLabelGenerator</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="src\Program.cs" />
+    <Compile Include="src\Models\LabelSettings.cs" />
+    <Compile Include="src\Models\LabelTemplate.cs" />
+    <Compile Include="src\Core\Code39Encoder.cs" />
+    <Compile Include="src\Core\ColorPalette.cs" />
+    <Compile Include="src\Core\LabelLayoutEngine.cs" />
+    <Compile Include="src\Rendering\PdfGenerator.cs" />
+    <Compile Include="src\Rendering\SheetRenderer.cs" />
+    <Compile Include="src\UI\MainForm.cs" />
+    <Compile Include="src\UI\SupportedLabelsDialog.cs" />
+    <Compile Include="src\UI\AboutDialog.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
